@@ -1,0 +1,2 @@
+﻿n_samples,bad_review_rate_pct,mcfadden_pseudo_r2,test_roc_auc,max_vif
+94500,12.76,0.1693,0.7534,2.777

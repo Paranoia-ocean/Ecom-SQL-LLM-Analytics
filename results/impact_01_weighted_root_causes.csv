@@ -1,0 +1,7 @@
+﻿primary_root_cause,cause_cn,est_platform_bad_orders,est_platform_share_pct,from_ontime_single,from_ontime_multi,from_delayed_any
+DELIVERY_DELAY_OR_LOST,物流超时/未收到/丢件,4746.0,38.68,1265.9,278.0,3202.2
+PRODUCT_QUALITY_DEFECT,质量瑕疵/破损/假货,2360.0,19.24,2017.9,204.7,137.9
+MISSING_OR_PARTIAL_ITEM,少发漏发/拆单未齐,2010.0,16.38,435.0,1491.9,82.8
+WRONG_ITEM_OR_MISMATCH,发错货/图文不符,1652.0,13.46,1424.4,116.9,110.6
+CUSTOMER_SERVICE_REFUND,客服失联/售后退款难,950.0,7.74,435.0,73.1,441.8
+OTHER_OR_UNCLEAR,情绪宣泄/未明原因,551.0,4.49,356.1,29.2,165.6

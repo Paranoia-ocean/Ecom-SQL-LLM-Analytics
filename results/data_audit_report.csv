@@ -1,0 +1,10 @@
+﻿table_name,row_count,col_count,expected_key,duplicate_key_rows,total_null_cells,columns_with_nulls
+orders,99441,8,order_id,0,4908,order_approved_at(160); order_delivered_carrier_date(1783); order_delivered_customer_date(2965)
+order_items,112650,7,order_id+order_item_id,0,0,无缺失
+order_payments,103886,5,order_id+payment_sequential,0,0,无缺失
+order_reviews,99224,7,review_id+order_id,0,145903,review_comment_title(87656); review_comment_message(58247)
+customers,99441,5,customer_id,0,0,无缺失
+products,32951,9,product_id,0,2448,product_category_name(610); product_name_lenght(610); product_description_lenght(610); product_photos_qty(610); product_weight_g(2); product_length_cm(2); product_height_cm(2); product_width_cm(2)
+sellers,3095,4,seller_id,0,0,无缺失
+geolocation,1000163,5,geolocation_zip_code_prefix,981148,0,无缺失
+category_translation,71,2,product_category_name,0,0,无缺失

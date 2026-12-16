@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Large raw data & local SQLite database (reproducible via step1 script)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.parquet
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
